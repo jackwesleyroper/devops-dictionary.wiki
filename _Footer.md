@@ -1,0 +1,1 @@
+Check out my blog https://jackwesleyroper.medium.com/ for more Cloud & DevOps related goodness!
